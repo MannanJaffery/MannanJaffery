@@ -1,211 +1,69 @@
-<div align="center">
+<img src="https://github.com/MannanJaffery.png?size=300" align="right" width="150" alt="Syed Muhammad Abdul Mannan">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c9a7&height=200&section=header&text=Mannan%20Jaffery&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%2B%20AI%20Engineer&descAlignY=58&descSize=18" width="100%"/>
+# Syed Muhammad Abdul Mannan
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=00C9A7&center=true&vCenter=true&multiline=true&repeat=true&width=650&lines=Software+Engineer+%7C+Full-Stack+Developer;AI+%2F+Agentic+Systems+Engineer;Python+%2B+FastAPI+%2B+React+%2F+Next.js;Building+AI-powered+products+at+Orbit+Lab+X" alt="Typing SVG" />
-</a>
+### AI & Full-Stack Engineer
 
-</div>
+I build LLM-powered products, retrieval systems and the web apps around them, from the React frontend to the FastAPI backend, and I deploy them with Docker and Kubernetes. Currently shipping AI features at **OrbitLabX** (remote), based in Islamabad, Pakistan, and open to remote roles.
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-mannan.is--a.dev-0E374E?style=flat-square&logo=googlechrome&logoColor=white)](https://mannan.is-a.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mannan--jaffery-0E374E?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mannan-jaffery)
+[![Email](https://img.shields.io/badge/Email-abdulmannan5497@gmail.com-0E374E?style=flat-square&logo=gmail&logoColor=white)](mailto:abdulmannan5497@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-PDF-C28D2C?style=flat-square&logo=readthedocs&logoColor=white)](https://mannan.is-a.dev/resume.pdf)
+[![Fiverr](https://img.shields.io/badge/Freelance-Fiverr-0E374E?style=flat-square&logo=fiverr&logoColor=white)](https://www.fiverr.com/gamingguy932)
 
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MannanJaffery)
-
-</div>
+<br clear="right">
 
 ---
 
-### 👋 About Me
+## About
 
-I'm a **Software Engineer specializing in Full-Stack Development and AI Engineering**, currently working part-time with **Orbit Lab X**, building an AI-powered location intelligence platform. I work across the full stack — from React/Next.js frontends to FastAPI backends, PostgreSQL data models, and LLM-powered conversational systems — with a growing focus on **agentic AI architectures**.
+- Full-stack engineer with a focus on **AI systems**: RAG, agentic workflows, voice agents and computer-vision models.
+- Comfortable across the whole stack: **Next.js / React / TypeScript** on the front, **Python / FastAPI / Django** on the back, **PostgreSQL, Redis and Supabase** for data.
+- I care about the parts that make AI features dependable: evaluation, observability, safe deployment and clear documentation.
+- Studying BS Software Engineering at **FAST-NUCES, Islamabad**, while working remotely with international teams.
 
-- 🔭 Currently building **Vaino AI**, an AI-powered Nomadic Intelligence Engine for Orbit Lab X
-- 🧠 Deepening my skills in **agentic AI**, multi-agent orchestration (Agno), and streaming AI architectures
-- 🌱 Exploring **voice AI agents** (LiveKit) and browser automation (Playwright)
-- 💬 Ask me about full-stack app architecture, FastAPI backends, or integrating LLMs into production apps
-- ⚡ Fun fact: I've shipped auth, database, and streaming AI systems all in the same app — end to end
+## Experience
 
----
+| Role | Company | Period |
+| --- | --- | --- |
+| **Full Stack & AI Engineer** (Remote) | OrbitLabX, Miami, Florida | Feb 2026 – Present |
+| **AI Engineer Intern** (Onsite) | Vantage Plus, Islamabad | Jun 2026 – Aug 2026 |
+| **Full-Stack Developer Intern** (Remote) | Lokal, Malaysia | Dec 2025 – Feb 2026 |
 
-### 🛠️ What I Build
+- **OrbitLabX:** led the Next.js / React / Tailwind frontend of a mobility platform MVP for digital nomads and built LangChain agentic workflows behind its conversational UI, with FastAPI and Supabase on the backend.
+- **Vantage Plus:** built bilingual (English and Urdu) AI voice agents with LiveKit and role-based access control for a healthcare platform.
+- **Lokal:** shipped React Native features and Django APIs on AWS DynamoDB.
 
-<table>
-<tr>
-<td width="50%">
+## Featured projects
 
-**🌐 Full-Stack AI Web Applications**
-Complete apps combining Next.js/React frontends, FastAPI backends, PostgreSQL/Supabase databases, authentication, and AI-powered features.
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Ideon**](https://github.com/MannanJaffery/Ideon) | Multi-agent decision-support platform with a deterministic verdict engine. Hybrid retrieval (BM25 + vectors) scores Recall@5 0.90 on a 30-query evaluation. Nine services run on Kubernetes with CI/CD, image scanning and automatic rollback. *Team of two.* | Python, FastAPI, React, Qdrant, Docker, Kubernetes, Jenkins |
+| [**Guitar Chord Recognition**](https://github.com/MannanJaffery/Guitar-Chord-Recognition) | Chord recognition from webcam and audio. A geometry-first vision pipeline reaches 79.1% on unseen takes, after an image CNN that scored 93.7% on a public test set failed on real webcam video. [Live demo](https://guitar-chord-recognition-wh6zytee5xy6j6pqgneznb.streamlit.app/). *Solo.* | Python, PyTorch, OpenCV, MediaPipe, scikit-learn, Streamlit |
+| [**CivicPulse**](https://github.com/MannanJaffery/civicpulse-platform) | Municipal complaint intake, AI triage and operations dashboard, with swappable triage providers (hosted LLM, local Ollama or a rule-based fallback). CI and CD pipelines, Kubernetes with autoscaling. *Team of two.* | FastAPI, React, PostgreSQL, Redis, Docker, Kubernetes |
+| [**SPRAT**](https://github.com/MannanJaffery/sprat) | Workspace for mining and classifying security and privacy goals from policy documents, with role-based access, an append-only audit log and AI-assisted analysis. *Team project.* | React, Node.js, Express, Supabase, Groq |
+| [**Halal Restaurant Finder**](https://github.com/MannanJaffery/Halal-Restaurant-Finder) | Mobile-first app for finding halal restaurants in Finland, with a live map, search, nearest-restaurant highlighting and favourites. [Live demo](https://halal-restaurant-finder-rho.vercel.app). | React, Vite, Leaflet |
+| [**Social Blog Platform**](https://github.com/MannanJaffery/social-blog-platform) | Blog and portfolio site with email and Google sign-in and an author dashboard. | Next.js, MongoDB, NextAuth |
 
-</td>
-<td width="50%">
+## Tech stack
 
-**💬 Streaming AI Conversational Systems**
-AI chat backends with SSE-based streaming, persistent sessions, chat history, and multi-LLM integration (OpenAI, Gemini, Mistral, Grok, DeepSeek, Qwen).
+| | |
+| --- | --- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-0E374E?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-0E374E?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-0E374E?style=flat-square&logo=javascript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-0E374E?style=flat-square&logo=postgresql&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-0E374E?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-0E374E?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-0E374E?style=flat-square&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0E374E?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-0E374E?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-0E374E?style=flat-square&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-0E374E?style=flat-square&logo=nodedotjs&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-0E374E?style=flat-square) |
+| **AI & ML** | ![LangChain](https://img.shields.io/badge/LangChain-0E374E?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-0E374E?style=flat-square) ![LiveKit](https://img.shields.io/badge/LiveKit-0E374E?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-0E374E?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-0E374E?style=flat-square&logo=opencv&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0E374E?style=flat-square&logo=scikitlearn&logoColor=white) |
+| **Data & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0E374E?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-0E374E?style=flat-square&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-0E374E?style=flat-square&logo=supabase&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-0E374E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-0E374E?style=flat-square) |
+| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-0E374E?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-0E374E?style=flat-square&logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0E374E?style=flat-square&logo=githubactions&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-0E374E?style=flat-square&logo=jenkins&logoColor=white) ![Git](https://img.shields.io/badge/Git-0E374E?style=flat-square&logo=git&logoColor=white) |
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+## Education and certifications
 
-**🔐 Authentication & API Architecture**
-OAuth and Supabase Auth flows, protected REST endpoints, session management, and secure frontend/backend integration.
+- **BS in Software Engineering**, FAST-NUCES, Islamabad (2024 – 2028)
+- Meta Front-End Developer Professional Certificate (React), Coursera
+- 100 Days of Code: The Complete Python Pro Bootcamp, Udemy
+- Best Organizer & Event Lead, Soventure Web Hackathon, FAST-NUCES
 
-</td>
-<td width="50%">
+## Get in touch
 
-**🤖 Agentic AI Systems**
-Agent-based architectures with Agno — database-backed agent sessions, multi-agent workflows, and AI workflow orchestration.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**🗺️ Location Intelligence Platforms**
-Data-driven exploration and comparison tools — location scoring, cost/air-quality insights, and AI-assisted recommendations.
-
-</td>
-<td width="50%">
-
-**🎙️ Voice AI & Automation**
-Multilingual voice-agent experiments with LiveKit, plus Playwright-based browser automation for data workflows.
-
-</td>
-</tr>
-</table>
-
----
-
-### 🧰 Tech Stack
-
-<div align="center">
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-
-**Backend**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=python&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**Database & Auth**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![OAuth](https://img.shields.io/badge/OAuth-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=for-the-badge&logo=alembic&logoColor=white)
-
-**AI / Agentic**
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Mistral AI](https://img.shields.io/badge/Mistral_AI-FF7000?style=for-the-badge&logo=mistralai&logoColor=white)
-![Agno](https://img.shields.io/badge/Agno-1E1E2E?style=for-the-badge&logo=robotframework&logoColor=white)
-![LiveKit](https://img.shields.io/badge/LiveKit-FF0055?style=for-the-badge&logo=webrtc&logoColor=white)
-
-**Tools & Deployment**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-
-</div>
-
----
-
-### 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🗺️ Orbit Lab X**
-Full-stack location intelligence platform for exploring, comparing, and discovering places to live, work, or travel — with community features, data insights, and AI-powered decision support.
-
-`Next.js` `React` `TypeScript` `FastAPI` `PostgreSQL` `Supabase` `Vercel`
-
-</td>
-<td width="50%" valign="top">
-
-**🤖 Vaino AI — Nomadic Intelligence Engine**
-AI conversational system delivering location-related assistance via streaming responses, persistent chat sessions, authentication, and multi-LLM backend orchestration.
-
-`Python` `FastAPI` `SSE` `Agno` `PostgreSQL` `LLM APIs`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🎙️ AI Voice Agent**
-Conversational voice-agent application supporting multilingual interaction and controlled agent access, built on real-time voice infrastructure.
-
-`Python` `LiveKit` `AI/LLM`
-
-</td>
-<td width="50%" valign="top">
-
-**⚙️ Browser Automation Toolkit**
-AI-assisted automation for data collection and repetitive workflows, combining backend orchestration with headless browser control.
-
-`Python` `Playwright` `FastAPI` `AI`
-
-</td>
-</tr>
-</table>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MannanJaffery&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MannanJaffery&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MannanJaffery&theme=tokyonight&hide_border=true&background=0D1117" alt="streak stats"/>
-
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MannanJaffery/MannanJaffery/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MannanJaffery/MannanJaffery/output/github-contribution-grid-snake.svg">
-  <img alt="contribution graph" src="https://raw.githubusercontent.com/MannanJaffery/MannanJaffery/output/github-contribution-grid-snake.svg">
-</picture>
-
----
-
-<div align="center">
-
-### 🤝 Let's Connect
-
-Open to collaborating on full-stack AI applications, agentic workflows, and backend systems.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C9A7?style=for-the-badge)](https://your-portfolio-link.com)
-[![Email](https://img.shields.io/badge/Say_Hi-Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=MannanJaffery&color=00c9a7&style=flat-square&label=Profile+Views)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,50:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
+I'm open to remote AI and full-stack engineering roles and to freelance projects. The quickest way to reach me is by email: **[abdulmannan5497@gmail.com](mailto:abdulmannan5497@gmail.com)**, or on [LinkedIn](https://www.linkedin.com/in/mannan-jaffery). More work and my resume are on my [portfolio](https://mannan.is-a.dev).
