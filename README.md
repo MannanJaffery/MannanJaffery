@@ -145,6 +145,18 @@ My personal site at [mannan.is-a.dev](https://mannan.is-a.dev): a data-driven Re
 - **Ship safely:** small non-root container images, health probes, scanned images, and rollbacks that I have watched work.
 - **Write it down:** architecture decision records, honest limitations and READMEs that explain why, not only how.
 
+## Focus areas
+
+| Area | What I build | See it in |
+| --- | --- | --- |
+| **RAG and retrieval** | Hybrid search (BM25 plus vectors, rank fusion, reranking) measured with Recall@5 and MRR@5 | [Ideon](https://github.com/MannanJaffery/Ideon) |
+| **Agentic AI** | Multi-agent workflows, tool calling, run tracing, cost budgets, deterministic decision layers | [Ideon](https://github.com/MannanJaffery/Ideon), [Restaurant Command Center](https://github.com/MannanJaffery/Automated-Restaurant-Management-AI-Powered), OrbitLabX (LangChain) |
+| **LLM-powered products** | Generated landing pages, idea scoring, competitor and market tools, triage with swappable model providers | [BloomQueue](https://github.com/MannanJaffery/BloomQueue), [CivicPulse](https://github.com/MannanJaffery/civicpulse-platform) |
+| **Voice AI** | Bilingual (English and Urdu) voice agents with LiveKit | Vantage Plus |
+| **Computer vision and audio ML** | PyTorch, OpenCV and MediaPipe pipelines, evaluated on real-world data | [Guitar Chord Recognition](https://github.com/MannanJaffery/Guitar-Chord-Recognition) |
+| **Full-stack engineering** | React and Next.js frontends with FastAPI, Node and Firebase backends, auth and payments | [Portfolio](https://github.com/MannanJaffery/Portfolio), [BloomQueue](https://github.com/MannanJaffery/BloomQueue), [Disaster Response MIS](https://github.com/MannanJaffery/AI-Powered-Disaster-Response-MIS) |
+| **DevOps and delivery** | Docker, Kubernetes, GitHub Actions, Jenkins, image scanning, rollbacks | [Ideon](https://github.com/MannanJaffery/Ideon), [CivicPulse](https://github.com/MannanJaffery/civicpulse-platform) |
+
 ## Tech stack
 
 | | |
@@ -160,8 +172,10 @@ My personal site at [mannan.is-a.dev](https://mannan.is-a.dev): a data-driven Re
 
 <p>
   <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=MannanJaffery&show_icons=true&hide_border=true&bg_color=00000000&title_color=C28D2C&icon_color=C28D2C&text_color=7d8590&count_private=true">
-  <img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MannanJaffery&layout=compact&hide_border=true&bg_color=00000000&title_color=C28D2C&text_color=7d8590">
+  <img height="160" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MannanJaffery&layout=compact&hide_border=true&bg_color=00000000&title_color=C28D2C&text_color=7d8590&langs_count=4&exclude_repo=social-blog-platform&hide=c%2B%2B,c,jupyter%20notebook,html,css,plpgsql,tsql,dockerfile,shell,powershell">
 </p>
+
+<sub>Language bytes only show the code I write by volume. The areas I work in are listed above under **Focus areas**.</sub>
 
 ## Education and certifications
 
