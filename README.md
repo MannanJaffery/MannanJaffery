@@ -1,5 +1,3 @@
-<img src="https://github.com/MannanJaffery.png?size=300" align="right" width="150" alt="Syed Muhammad Abdul Mannan">
-
 # Syed Muhammad Abdul Mannan
 
 ### AI & Full-Stack Engineer
@@ -11,8 +9,6 @@ I build LLM-powered products, retrieval systems and the web apps around them, fr
 [![Email](https://img.shields.io/badge/Email-abdulmannan5497@gmail.com-0E374E?style=flat-square&logo=gmail&logoColor=white)](mailto:abdulmannan5497@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-PDF-C28D2C?style=flat-square&logo=readthedocs&logoColor=white)](https://mannan.is-a.dev/resume.pdf)
 [![Fiverr](https://img.shields.io/badge/Freelance-Fiverr-0E374E?style=flat-square&logo=fiverr&logoColor=white)](https://www.fiverr.com/gamingguy932)
-
-<br clear="right">
 
 ---
 
@@ -84,7 +80,7 @@ Multi-agent decision-support platform. Models only produce evidence-cited scores
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MannanJaffery/Guitar-Chord-Recognition"><img src="https://raw.githubusercontent.com/MannanJaffery/Portfolio/main/public/projects/guitar-chord-recognition.jpg" alt="Guitar Chord Recognition" width="100%"></a>
+<a href="https://github.com/MannanJaffery/Guitar-Chord-Recognition"><img src="https://raw.githubusercontent.com/MannanJaffery/Portfolio/main/public/projects/guitar/audio-c.jpg" alt="Guitar Chord Recognition" width="100%"></a>
 
 ### [Guitar Chord Recognition](https://github.com/MannanJaffery/Guitar-Chord-Recognition)
 Recognises guitar chords from webcam video and from audio. An image CNN scored 93.7% on a public test set but failed on real webcam video, so the vision side was rebuilt geometry-first.
@@ -116,7 +112,7 @@ AI-powered idea validation platform. Generate a landing page for an idea, collec
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/MannanJaffery/Portfolio"><img src="assets/portfolio.png" alt="Portfolio" width="100%"></a>
+<a href="https://github.com/MannanJaffery/Portfolio"><img src="assets/portfolio-uses.png" alt="Portfolio" width="100%"></a>
 
 ### [Portfolio](https://github.com/MannanJaffery/Portfolio)
 My personal site at [mannan.is-a.dev](https://mannan.is-a.dev): a data-driven React and TypeScript portfolio with project pages, deep dives, screenshots and a downloadable resume.
